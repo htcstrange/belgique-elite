@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belgique Elite RP</title>
+<meta name="claude:search" content="Page d'accueil d'un serveur de jeu de rôle FiveM, Belgique Elite, avec un bouton qui ouvre FiveM et connecte directement au serveur, et un bouton pour rejoindre le Discord. Elle montre une ville la nuit sous un ciel aux couleurs du drapeau belge, puis les étapes pour entrer sur le serveur et la commande de connexion à copier. Ressemble à une page d'invitation ou à une carte de serveur de jeu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0c0f;--ink:#f4f1e8;--mute:#a9a49a;--yel:#fdda24;--red:#ef3340;--line:#26262c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.flag{display:grid;grid-template-columns:1fr 1fr 1fr;height:8px}
+.flag i:nth-child(1){background:#000}.flag i:nth-child(2){background:var(--yel)}.flag i:nth-child(3){background:var(--red)}
+header.band{padding-block:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font:800 20px/1 Archivo,sans-serif;font-stretch:112%;letter-spacing:.01em}
+.logo b{color:var(--yel)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center;padding-top:clamp(16px,3vw,40px)}
+.tag{display:inline-block;background:var(--yel);color:#111;font-weight:600;font-size:14px;padding:4px 10px;border-radius:4px}
+h1{font:800 clamp(38px,6vw,64px)/1.02 Archivo,sans-serif;font-stretch:112%;margin:16px 0 14px}
+.lead{font-size:17px;color:#d8d3c8;max-width:34em;margin:0 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent}
+.btn.main{background:var(--yel);color:#111}.btn.main:hover{background:#ffe75e}
+.btn.alt{border-color:var(--ink);color:var(--ink)}.btn.alt:hover{background:var(--ink);color:#111}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.help{font-size:14px;color:var(--mute);max-width:36em;margin:14px 0 0}
+.help a{color:var(--yel)}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;color:var(--mute);font-size:15px}
+.facts strong{display:block;color:var(--ink);font:800 26px/1.1 Archivo,sans-serif;font-stretch:112%}
+.scene{width:100%;height:auto;display:block;border-radius:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(16px,3vw,32px);counter-reset:s}
+.steps div{border-top:4px solid var(--line);padding-top:18px}
+.steps div:first-child{border-color:var(--yel)}
+.steps h3{font:800 22px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0 0 8px}
+.steps p{margin:0;color:#cfcabf}
+h2{font:800 clamp(30px,4vw,44px)/1.05 Archivo,sans-serif;font-stretch:112%;margin:0 0 28px}
+.yel{background:var(--yel);color:#111}
+.yel h2{margin-bottom:10px}
+.cmd{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch;margin-top:18px}
+.cmd code{flex:1 1 280px;background:#111;color:var(--yel);font:600 17px/1.4 ui-monospace,Consolas,monospace;padding:12px 16px;border-radius:8px;overflow-wrap:anywhere}
+.cmd button{min-height:48px;padding:0 20px;border-radius:8px;border:2px solid #111;background:transparent;color:#111;font:600 16px Archivo,sans-serif;cursor:pointer}
+.cmd button:hover{background:#111;color:var(--yel)}
+.yel p{margin:0;max-width:40em}
+footer.band{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:14px;padding-block:28px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.scene{order:-1}}
+@media(prefers-reduced-motion:no-preference){.win{animation:blink 6s infinite}.w2{animation-delay:2s}.w3{animation-delay:4s}@keyframes blink{0%,80%,100%{opacity:1}85%{opacity:.25}}}
+</style>
+</head>
+<body>
+<div class="flag"><i></i><i></i><i></i></div>
+
+<header class="band wrap">
+  <div class="logo">BELGIQUE <b>ELITE</b></div>
+  <nav><a href="#rejoindre">Rejoindre</a><a href="https://discord.gg/h43PmmrRJ3">Discord</a></nav>
+</header>
+
+<section class="band wrap hero">
+  <div>
+    <span class="tag">Serveur FiveM · Roleplay</span>
+    <h1>[BE] Belgique Elite</h1>
+    <p class="lead">Un serveur de jeu de rôle belge sur GTA V. Rejoins la communauté sur Discord, passe la whitelist, puis lance ta première session en ville.</p>
+    <div class="cta">
+      <a class="btn main" id="play" href="fivem://connect/cfx.re/join/zjje7mp">Se connecter au serveur</a>
+      <a class="btn alt" href="https://discord.gg/h43PmmrRJ3">Rejoindre le Discord</a>
+    </div>
+    <p class="help" id="help">Le bouton ouvre FiveM et te connecte directement. Il faut que FiveM soit installé ; ton navigateur peut te demander d'autoriser l'ouverture. Rien ne se passe ? <a href="https://cfx.re/join/zjje7mp">Passer par cfx.re/join/zjje7mp</a> ou <a href="https://fivem.net">installer FiveM</a>.</p>
+    <div class="facts">
+      <div><strong>32</strong>places</div>
+      <div><strong>ESX</strong>Legacy</div>
+      <div><strong>OneSync</strong>activé</div>
+    </div>
+  </div>
+
+  <svg class="scene" viewBox="0 0 600 440" role="img" aria-label="Ville la nuit sous un ciel noir, jaune et rouge">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#14141a"/><stop offset=".55" stop-color="#3a1a1f"/><stop offset="1" stop-color="#c2262f"/>
+      </linearGradient>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe75e"/><stop offset="1" stop-color="#f5b400"/>
+      </linearGradient>
+      <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1a1a20"/><stop offset="1" stop-color="#08080a"/>
+      </linearGradient>
+    </defs>
+    <rect width="600" height="440" fill="url(#sky)"/>
+    <circle cx="300" cy="300" r="120" fill="url(#sun)"/>
+    <rect x="0" y="286" width="600" height="4" fill="#c2262f" opacity=".6"/>
+    <rect x="0" y="300" width="600" height="3" fill="#c2262f" opacity=".5"/>
+    <!-- far skyline -->
+    <g fill="#5a2228" opacity=".85">
+      <rect x="10" y="250" width="50" height="120"/><rect x="66" y="222" width="34" height="150"/><rect x="108" y="262" width="58" height="110"/>
+      <rect x="430" y="240" width="44" height="130"/><rect x="480" y="214" width="30" height="160"/><rect x="516" y="256" width="74" height="116"/>
+    </g>
+    <!-- Atomium-like landmark -->
+    <g stroke="#2a1114" stroke-width="6" fill="none">
+      <line x1="300" y1="210" x2="300" y2="370"/><line x1="262" y1="248" x2="338" y2="248"/><line x1="268" y1="214" x2="332" y2="282"/><line x1="332" y1="214" x2="268" y2="282"/>
+    </g>
+    <g fill="#2a1114">
+      <circle cx="300" cy="210" r="15"/><circle cx="300" cy="248" r="15"/><circle cx="300" cy="286" r="15"/>
+      <circle cx="262" cy="248" r="13"/><circle cx="338" cy="248" r="13"/><circle cx="268" cy="214" r="12"/><circle cx="332" cy="214" r="12"/><circle cx="268" cy="282" r="12"/><circle cx="332" cy="282" r="12"/>
+    </g>
+    <g fill="#ff8f96" opacity=".5"><circle cx="295" cy="205" r="4"/><circle cx="295" cy="243" r="4"/><circle cx="258" cy="244" r="3"/><circle cx="334" cy="244" r="3"/></g>
+    <!-- near buildings -->
+    <g fill="#141418">
+      <rect x="0" y="292" width="92" height="150"/><rect x="92" y="316" width="70" height="126"/><rect x="162" y="276" width="56" height="166"/>
+      <rect x="382" y="284" width="64" height="158"/><rect x="446" y="304" width="80" height="138"/><rect x="526" y="270" width="74" height="172"/>
+    </g>
+    <g fill="#fdda24">
+      <rect class="win" x="14" y="306" width="10" height="12"/><rect class="win w2" x="38" y="306" width="10" height="12"/><rect x="62" y="330" width="10" height="12"/>
+      <rect x="14" y="354" width="10" height="12"/><rect class="win w3" x="104" y="330" width="10" height="12"/><rect x="128" y="354" width="10" height="12"/>
+      <rect x="174" y="292" width="10" height="12"/><rect class="win w2" x="196" y="316" width="10" height="12"/><rect x="174" y="340" width="10" height="12"/>
+      <rect x="394" y="300" width="10" height="12"/><rect class="win" x="418" y="324" width="10" height="12"/><rect x="460" y="320" width="10" height="12"/>
+      <rect class="win w3" x="486" y="344" width="10" height="12"/><rect x="540" y="286" width="10" height="12"/><rect class="win w2" x="566" y="310" width="10" height="12"/><rect x="540" y="334" width="10" height="12"/>
+    </g>
+    <!-- road -->
+    <path d="M0 400 L600 400 L600 440 L0 440Z" fill="url(#road)"/>
+    <g fill="#fdda24"><rect x="40" y="418" width="46" height="5"/><rect x="150" y="418" width="46" height="5"/><rect x="260" y="418" width="46" height="5"/><rect x="370" y="418" width="46" height="5"/><rect x="480" y="418" width="46" height="5"/></g>
+    <!-- police car -->
+    <g transform="translate(206 372)">
+      <ellipse cx="44" cy="40" rx="48" ry="5" fill="#000" opacity=".5"/>
+      <path d="M4 22 Q6 12 22 10 L32 0 L62 0 L74 10 Q88 12 88 24 L88 34 L4 34Z" fill="#f4f1e8"/>
+      <path d="M34 3 L60 3 L68 11 L28 11Z" fill="#20242c"/>
+      <rect x="4" y="20" width="84" height="6" fill="#1f4fbf"/>
+      <rect x="38" y="-6" width="8" height="6" fill="#ef3340"/><rect x="46" y="-6" width="8" height="6" fill="#1f4fbf"/>
+      <circle cx="22" cy="34" r="8" fill="#0c0c0f"/><circle cx="70" cy="34" r="8" fill="#0c0c0f"/>
+      <circle cx="22" cy="34" r="3" fill="#777"/><circle cx="70" cy="34" r="3" fill="#777"/>
+    </g>
+  </svg>
+</section>
+
+<section class="band wrap" id="rejoindre">
+  <h2>Rejoindre en trois étapes</h2>
+  <div class="steps" id="steps"></div>
+</section>
+
+<section class="band yel">
+  <div class="wrap">
+    <h2>Connexion directe</h2>
+    <p>Si le bouton ne marche pas : dans FiveM, appuie sur F8 pour ouvrir la console, colle cette commande puis valide avec Entrée.</p>
+    <div class="cmd">
+      <code id="cmd">connect cfx.re/join/zjje7mp</code>
+      <button type="button" id="copy">Copier</button>
+    </div>
+  </div>
+</section>
+
+<footer class="band wrap">
+  <span>[BE] Belgique Elite · serveur FiveM</span>
+  <a href="https://discord.gg/h43PmmrRJ3">discord.gg/h43PmmrRJ3</a>
+</footer>
+
+<script>
+{
+  const steps = [
+    ['Rejoins le Discord', 'Toutes les annonces, le règlement et la whitelist passent par notre Discord.'],
+    ['Passe la whitelist', 'Ouvre un ticket de candidature sur le Discord et attends la réponse du staff.'],
+    ['Lance FiveM', 'Clique sur « Se connecter au serveur » : FiveM s\'ouvre et te connecte tout seul.']
+  ];
+  document.getElementById('steps').innerHTML = steps.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  // Le lien fivem:// ouvre FiveM ; si la page est affichée dans un cadre, on tente l'ouverture dans la fenêtre principale
+  const play = document.getElementById('play');
+  play.addEventListener('click', (e) => {
+    e.preventDefault();
+    try { window.top.location.href = play.href; }
+    catch { location.href = play.href; }
+    document.getElementById('help').style.color = 'var(--ink)';
+  });
+
+  const btn = document.getElementById('copy');
+  btn.addEventListener('click', async () => {
+    const text = document.getElementById('cmd').textContent;
+    try { await navigator.clipboard.writeText(text); btn.textContent = 'Copié'; }
+    catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('cmd')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Sélectionné, fais Ctrl+C'; }
+    setTimeout(() => { btn.textContent = 'Copier'; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
